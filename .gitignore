@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Database
+server/*.db
+
+# Build
+client/build/
+dist/
+
+# Claude
+.claude/
+
+# Generated media
+media/images/*
+media/videos/*
+!media/images/.gitkeep
+!media/videos/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
